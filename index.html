@@ -78,7 +78,7 @@ The <code><dfn data-cite="netinfo#networkinformation-interface">NetworkInformati
 
   #### <code><dfn>Save-Data</dfn></code> Request Header Field
 
-  The <a>SaveData</a> request header is a Client Hint [[CLIENT-HINTS]]. The header's value is an `sh-list` [[STRUCTURED-HEADERS]] which contains `token`s, indicating the user agent's preference for reduced data usage.
+  The <a>Save-Data</a> request header is a Client Hint [[CLIENT-HINTS]]. The header's value is an `sh-list` [[STRUCTURED-HEADERS]] which contains `token`s, indicating the user agent's preference for reduced data usage.
 
   <pre class="nohighlight">
     Save-Data = sh-list
@@ -119,7 +119,7 @@ For example, user agents may decide to omit or lie about the user's preference w
 <section id="iana-considerations">
 ## IANA Considerations
 
-The following three HTTP request header fields should be added to the permanent registry of message header fields (see [[RFC3864]]), taking into account the guidelines given by HTTP/1.1 [[RFC7231]].
+The following HTTP request header field should be added to the permanent registry of message header fields (see [[RFC3864]]), taking into account the guidelines given by HTTP/1.1 [[RFC7231]].
 
 <section id="registration-save-data">
 ### `Save-Data` Request Header Field Registration
@@ -128,7 +128,7 @@ The following three HTTP request header fields should be added to the permanent 
 * Applicable Protocol: Hypertext Transfer Protocol (HTTP)
 * Status: Standard
 * Author/Change controller: W3C
-* Specification document(s): W3C TR https://www.w3.org/TR/netinfo/
+* Specification document(s): https://wicg.github.io/savedata/
 
 </section>
 
